@@ -3,7 +3,7 @@
 This repository contains a Streamlit web application that predicts diabetes risk using a scikit-learn machine learning classification pipeline trained on the Pima Indians Diabetes dataset.
 
 ##  Live Demo
-Access the deployed app here: [http://localhost:8501](http://localhost:8501)
+Access the deployed app here: https://diabetes-app-app-6meu2yz3mqnywmtrdpeuis.streamlit.app/
 
 ##  Repository Structure
 - `classification_app.py`: Main Streamlit app script containing user inputs and model inference.
